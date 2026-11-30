@@ -1,4 +1,9 @@
 package com.pluralsight.enums;
 
-public class MeatType {
+public enum MeatType {
+    STEAK,
+    CHICKEN,
+    HAM,
+    GENOA_SALAMI,
+    FIELD_ROAST
 }
