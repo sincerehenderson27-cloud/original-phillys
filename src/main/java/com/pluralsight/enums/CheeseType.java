@@ -1,4 +1,8 @@
 package com.pluralsight.enums;
 
-public class CheeseType {
+public enum CheeseType {
+    AMERICAN,
+    PROVOLONE,
+    MOZZARELLA,
+    CHEDDAR_SAUCE
 }
