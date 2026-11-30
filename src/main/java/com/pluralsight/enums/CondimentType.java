@@ -1,4 +1,11 @@
 package com.pluralsight.enums;
 
-public class CondimentType {
+public enum CondimentType {
+    MAYO,
+    OIL_AND_VINEGAR,
+    PIZZA_SAUCE,
+    MUSTARD,
+    RELISH,
+    BBQ,
+    TARTAR_SAUCE
 }
