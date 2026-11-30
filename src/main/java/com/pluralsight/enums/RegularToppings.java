@@ -1,4 +1,11 @@
 package com.pluralsight.enums;
 
-public class RegularToppings {
+public enum RegularToppings {
+    LETTUCE,
+    TOMATOES,
+    ONIONS,
+    MUSHROOMS,
+    BELL_PEPPERS,
+    HOT_PEPPERS,
+    SWEET_PEPPERS
 }
