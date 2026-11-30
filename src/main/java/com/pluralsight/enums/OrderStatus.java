@@ -1,4 +1,7 @@
 package com.pluralsight.enums;
 
-public class OrderStatus {
+public enum OrderStatus {
+    OPEN,
+    COMPLETED,
+    CANCELLED
 }

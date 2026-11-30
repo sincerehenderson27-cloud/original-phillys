@@ -1,4 +1,9 @@
 package com.pluralsight.enums;
 
-public class DrinkFlavor {
+public enum DrinkFlavor {
+    COKE,
+    DIET_COKE,
+    SPRITE,
+    LEMONADE,
+    WATER
 }
