@@ -1,4 +1,9 @@
 package com.pluralsight.enums;
 
-public class ToppingCategory {
+public enum ToppingCategory {
+    MEAT,
+    CHEESE,
+    REGULAR,
+    CONDIMENT
 }
+

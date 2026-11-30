@@ -3,8 +3,6 @@ package com.pluralsight.enums;
 public enum SandwichType {
 
     // Steak Sandwiches
-    PHILLY_STYLE_CHEESESTEAK,
-    PHILLYS_CHEESESTEAK,
     DELUXE_CHEESESTEAK,
     CHEESESTEAK_HOAGIE,
     MUSHROOM_CHEESESTEAK,
