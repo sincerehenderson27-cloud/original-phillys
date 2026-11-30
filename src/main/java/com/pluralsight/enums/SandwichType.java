@@ -1,4 +1,29 @@
 package com.pluralsight.enums;
 
-public class SandwichType {
+public enum SandwichType {
+
+    // Steak Sandwiches
+    PHILLY_STYLE_CHEESESTEAK,
+    PHILLYS_CHEESESTEAK,
+    DELUXE_CHEESESTEAK,
+    CHEESESTEAK_HOAGIE,
+    MUSHROOM_CHEESESTEAK,
+    CHEESESTEAK,
+    PEPPER_CHEESESTEAK,
+    PIZZA_STEAK,
+
+    // Chicken Sandwiches
+    DELUXE_CHICKEN,
+    CHICKEN_CHEESE_HOAGIE,
+    MUSHROOM_CHICKEN_CHEESE,
+    CHICKEN_CHEESE,
+    PEPPER_CHICKEN_CHEESE,
+    PIZZA_CHICKEN_CHEESE,
+
+    // Hoagies / Veggie
+    ITALIAN_HOAGIE,
+    FIELD_ROAST_HOAGIE,
+    FIELD_ROAST_VEGGIE_DELUXE,
+    VEGGIE_DELUXE,
+    PIZZA_VEGGIE
 }
