@@ -1,4 +1,5 @@
 package com.pluralsight.interfaces;
 
-public class Priceable {
+public interface Priceable {
+    double getPrice();
 }

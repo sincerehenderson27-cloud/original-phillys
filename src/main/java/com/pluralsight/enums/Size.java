@@ -1,7 +1,7 @@
 package com.pluralsight.enums;
 
 public enum Size {
-        KIDS,
+        GIANT,
         HALF,
     FULL,
 
